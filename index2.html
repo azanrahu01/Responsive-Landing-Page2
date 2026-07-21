@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Training Solution</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:#fff;
+}
+
+/* Navbar */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+.logo{
+    color:#ff0000;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff0000;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200") center/cover;
+}
+
+.hero-content{
+    animation:fadeUp 1.5s;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#ff0000;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#ff0000;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px red;
+}
+
+/* Section */
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#ff0000;
+}
+
+/* Cards */
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:30px;
+    transition:.4s;
+    animation:fadeUp 1.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(255,0,0,.5);
+}
+
+.card h3{
+    color:#ff0000;
+    margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    max-width:600px;
+    padding:15px;
+    margin:10px auto;
+    display:block;
+    border:none;
+    border-radius:8px;
+}
+
+.contact button{
+    background:red;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact button:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+DTS
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">About</a>
+
+<a href="#">Courses</a>
+
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Expert Trainers</h1>
+
+<p>
+Dynamic Training Solution provides practical IT courses with modern learning methods.
+</p>
+
+<a href="#" class="btn">
+Explore Courses
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Professional Courses
+</h2>
+
+<div class="container">
+
+<div class="card">
+
+<h3>Web Development</h3>
+
+<p>
+HTML, CSS, JavaScript, PHP & MySQL with Live Projects.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Java Programming</h3>
+
+<p>
+Core Java, OOP, JDBC and Project Development.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Graphic Design</h3>
+
+<p>
+Photoshop, Illustrator and Professional Designing Skills.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="title">
+Contact Us
+</h2>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>
+Send Message
+</button>
+
+</section>
+
+<footer>
+
+© 2026 Dynamic Training Solution | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
